@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Administrador",
+      "email": "admin@test.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "854b",
+      "name": "sofia",
+      "email": "sofia@",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "addf",
+      "name": "carlos",
+      "email": "c@",
+      "password": "123",
+      "role": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "items": [
+        {
+          "name": "Classic Beef Burger",
+          "price": 8.5,
+          "qty": 2
+        }
+      ],
+      "total": 17,
+      "status": "pending",
+      "date": "2026-01-28T15:30:00.000Z"
+    },
+    {
+      "id": "f132",
+      "userId": "854b",
+      "items": [
+        {
+          "name": "Classic Beef Burger",
+          "price": 8.5,
+          "qty": 2
+        }
+      ],
+      "total": 17,
+      "status": "pending",
+      "date": "2026-01-28T16:37:52.438Z"
+    },
+    {
+      "id": "00db",
+      "userId": "854b",
+      "items": [
+        {
+          "name": "Golden Fries",
+          "price": 3,
+          "qty": 3
+        }
+      ],
+      "total": 9,
+      "status": "pending",
+      "date": "2026-01-28T16:42:12.158Z"
+    },
+    {
+      "id": "840b",
+      "userId": "854b",
+      "items": [
+        {
+          "name": "Golden Fries",
+          "price": 3,
+          "qty": 2
+        }
+      ],
+      "total": 6,
+      "status": "pending",
+      "date": "2026-01-28T17:04:11.610Z"
+    }
+  ]
+}

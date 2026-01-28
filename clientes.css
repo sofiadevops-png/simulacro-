@@ -1,0 +1,102 @@
+body {
+  background-color: #f4f7f9;
+  font-family: system-ui, sans-serif;
+}
+/* NAVBAR */
+.custom-navbar {
+  background: #22c55e;
+  height: 70px;
+}
+
+.navbar-brand {
+  font-size: 22px;
+}
+
+.nav-link {
+  color: #e5f9ee !important;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.navbar-toggler {
+  border: none;
+}
+/* Card general */
+.dashboard-card {
+  border: none;
+  border-radius: 16px;
+}
+
+/* Search */
+.search-box .form-control,
+.search-box .input-group-text {
+  border-radius: 10px;
+}
+
+/* Categorías */
+.btn-category {
+  border-radius: 20px;
+  background: #e5e7eb;
+  border: none;
+  font-size: 14px;
+}
+
+.btn-category.active {
+  background: #22c55e;
+  color: #fff;
+}
+
+/* Productos */
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 15px;
+  height: 100%;
+}
+
+.product-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.price {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+/* Botón add */
+.btn-add {
+  background: #22c55e;
+  color: white;
+  border-radius: 10px;
+}
+
+.btn-add:hover {
+  background: #16a34a;
+}
+
+/* Order */
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Confirm */
+.btn-confirm {
+  background: #22c55e;
+  color: #fff;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.btn-confirm:hover {
+  background: #16a34a;
+}
